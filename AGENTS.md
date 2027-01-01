@@ -1,0 +1,1 @@
+- README.md should be written by humans, for humans. Suggest concise and readable changes, do not modify directly.
